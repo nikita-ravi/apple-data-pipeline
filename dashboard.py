@@ -112,10 +112,10 @@ st.markdown("""
 @st.cache_resource
 def init_connection():
     return psycopg2.connect(
-        host=st.secrets["database"]["host"],
-        database=st.secrets["database"]["database"],
-        user=st.secrets["database"]["user"],
-        password=st.secrets["database"]["password"]
+        host=st.secrets["DB_HOST"],
+        database=st.secrets["DB_NAME"],
+        user=st.secrets["DB_USER"],
+        password=st.secrets["DB_PASSWORD"]
     )
 
 @st.cache_data(ttl=60) 

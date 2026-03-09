@@ -1,20 +1,8 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-
-# Environments
-phase1/venv/
 .env
-
-# Streamlit
-.streamlit/
-*.streamlit*
-
-# Airflow
-airflow-docker/logs/
-airflow-docker/.env
-
-# MacOS
+venv/
 .DS_Store
+__pycache__/
+*.pyc
+*/__pycache__/*
+airflow-docker/logs/
+.streamlit/secrets.toml
