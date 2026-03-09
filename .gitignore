@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+phase1/venv/
+.env
+
+# Streamlit
+.streamlit/
+*.streamlit*
+
+# Airflow
+airflow-docker/logs/
+airflow-docker/.env
+
+# MacOS
+.DS_Store
